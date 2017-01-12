@@ -1,3 +1,5 @@
+Welcome to the wiki. Here you'll find the documentation of the classes implemented.
+
 # Classes
 
 ### [Image](https://github.com/mateus-etto/AppEducacional-Parasitologia/wiki/Image)
