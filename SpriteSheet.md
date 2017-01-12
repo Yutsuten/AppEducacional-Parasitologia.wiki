@@ -1,0 +1,11 @@
+### Methods
+- setPosition(coordX, coordY)
+- setScale(newScale)
+- setAlpha(newAlpha)
+- getAlpha()
+- setFrame(frame)
+- setNumSprites(numSpritesPerLine, numberOfSprites)
+- setAnimationDelay(animationDelay)
+- setLoop(loopValue)
+- beginAnimation()
+- stopAnimation()
