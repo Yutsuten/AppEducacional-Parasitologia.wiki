@@ -83,3 +83,47 @@ Retorna o valor que representa a escala da imagem.
 
 ### getBrightness()
 Retorna o valor do brilho da imagem.
+
+### changeAlpha(newAlpha, time)
+Altera o valor de alpha (transparência) da imagem para um novo alpha (newAlpha),
+sendo que esta alteração irá acontecer durante o tempo determinado em *time* (milissegundos).
+
+### changeBrightness(newBrightness, time)
+Altera o valor do brilho da imagem para um novo brilho (newBrightness),
+sendo que esta alteração irá acontecer durante o tempo determinado em *time* (milissegundos).
+
+### changeScale(newScale, time)
+Altera o valor da escala da imagem para uma nova escala (newScale),
+sendo que esta alteração irá acontecer durante o tempo determinado em *time* (milissegundos).
+
+### move(newX, newY, time)
+Move a imagem para uma nova coordenada (newX, newY),
+sendo que esta alteração irá acontecer durante o tempo determinado em *time* (milissegundos).
+
+### addGlow(strength)
+Adiciona um brilho no contorno da imagem.
+Por padrão, *strength* tem valor 10.
+
+### removeGlow()
+Remove o brilho no contorno da imagem.
+
+### enable()
+Habilita a imagem e permite que ela fique visível ao usuário.
+
+### disable()
+Desabilita a imagem, como se ela não existisse mais.
+
+### onMouseOver()
+Função que é chamada quando o usuário passa o mouse em cima da imagem.
+
+Só funciona se a imagem for interativa.
+
+### onMouseOut()
+Função que é chamada quando o usuário tira o mouse de cima da imagem.
+
+Só funciona se a imagem for interativa.
+
+### onclick()
+Função que é chamada quando o usuário clica na imagem.
+
+Só funciona se a imagem for interativa.
