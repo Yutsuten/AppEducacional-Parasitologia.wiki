@@ -5,7 +5,7 @@ e não são interativas.
 Para instanciar uma imagem, basta usar a seguinte sintaxe:
 
 ```javascript
-variável = new Game.Image("nomeDaImagem.png")
+variavel = new Game.Image("nomeDaImagem.png");
 ```
 
 As imagens podem ter o formato png ou jpg.
