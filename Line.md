@@ -11,3 +11,20 @@ Sendo que x1 e y1 são as coordenadas do início da linha,
 e x2 e y2 as coordenadas do fim da linha.
 Ao ligar as duas coordenadas,
 a biblioteca o faz com uma linha de largura *lineWidth* pixels.
+
+## Métodos
+Dois métodos herdados de Primitive foram desabilitados:
+- setPosition
+- setRotation
+
+Além disso, outros 2 métodos foram implementados nesta classe:
+
+### addArrowAtBeginning(size)
+Adiciona uma marca (triângulo) que representa uma seta no início da reta.
+
+Por padrão, o tamanho do triângulo é 7 vezes a largura da linha.
+
+### addArrowAtEnd(size)
+Adiciona uma marca (triângulo) que representa uma seta no fim da reta.
+
+Por padrão, o tamanho do triângulo é 7 vezes a largura da linha.
