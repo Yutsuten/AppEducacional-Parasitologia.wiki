@@ -1,11 +1,1 @@
-### Methods
-- setPosition(coordX, coordY)
-- setScale(newScale)
-- setAlpha(newAlpha)
-- getAlpha()
-- setFrame(frame)
-- setNumSprites(numSpritesPerLine, numberOfSprites)
-- setAnimationDelay(animationDelay)
-- setLoop(loopValue)
-- beginAnimation()
-- stopAnimation()
+Esta classe parou de ser atualizada e não tem mais suporte para funcionar no jogo.
