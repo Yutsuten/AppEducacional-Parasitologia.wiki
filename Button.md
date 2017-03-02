@@ -11,14 +11,14 @@ Sendo que os 3 primeiros parâmetros são imagens para os 3 diferentes estados d
 e o último parâmetro é escolhido o estilo do texto do botão.
 
 ## Métodos
-### setPosition
+### setPosition(coordX, coordY)
 Posiciona o botão na coordenada desejada.
 
-### setAlpha
+### setAlpha(newAlpha)
 Altera a transparência do botão.
 Botão opaco tem alpha = 1,
 enquanto botão totalmente transparente tem alpha = 0.
 
-### setZorder
+### setZorder(newZorder)
 Altera a ordem com que o botão será desenhado.
 Por padrão, z-order tem valor 5.
