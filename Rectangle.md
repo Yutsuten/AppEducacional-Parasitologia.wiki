@@ -1,4 +1,4 @@
-A classe Rectangle é a classe que permite desenhar rectângulos na cena.
+A classe Rectangle é a classe que permite desenhar retângulos na cena.
 Esta classe herda todas as caracteristicas da classe Primitive.
 
 Para desenhar um rectângulo, basta usar a seguinte sintaxe:
