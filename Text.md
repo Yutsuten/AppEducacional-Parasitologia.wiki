@@ -10,9 +10,18 @@ variavel = new Game.Text("texto a ser escrito", style);
 O estilo do texto pode ser escrito na seguinte forma:
 
 ```javascript
-{font: "30px Arial", fontWeight: 'bold',
-dropShadow: true, dropShadowBlur: 10,
-fill: 0xFFFFFF, align: "left"}
+{
+  "default": {fontFamily: "Arial", fontSize: "30px",
+    dropShadow: true, dropShadowBlur: 10,
+    fill: 0xFFFFFF, align: "left"
+  },
+  "i" : {
+    fontStyle: "italic"
+  },
+  "b" : {
+    fontStyle: "bold"
+  }
+}
 ```
 
 Não é obrigatório colocar todos os parâmetros como no exemplo acima.
