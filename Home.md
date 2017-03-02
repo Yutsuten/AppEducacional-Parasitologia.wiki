@@ -1,6 +1,6 @@
 Bem vindo à wiki.
 
-Aqui se concontra a documentação de todas as classes do algoritmo desenvolvido neste projeto,
+Aqui se concontra a documentação de todas as classes desenvolvidas neste projeto,
 além de funções que podem ser chamadas para a criação de um jogo *point and click*.
 
 # Classes
