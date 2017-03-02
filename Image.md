@@ -123,7 +123,7 @@ Função que é chamada quando o usuário tira o mouse de cima da imagem.
 
 Só funciona se a imagem for interativa.
 
-### onclick()
+### onClick()
 Função que é chamada quando o usuário clica na imagem.
 
 Só funciona se a imagem for interativa.
