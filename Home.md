@@ -1,7 +1,7 @@
 Bem vindo à wiki.
 
 Aqui se concontra a documentação de todas as classes desenvolvidas neste projeto,
-além de funções que podem ser chamadas para a criação de um jogo *point and click*.
+cujo objetivo é facilitar a criação de um jogo *point and click*.
 
 # Classes
 
