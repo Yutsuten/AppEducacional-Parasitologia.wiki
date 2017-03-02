@@ -22,9 +22,11 @@ Além disso, outros 2 métodos foram implementados nesta classe:
 ### addArrowAtBeginning(size)
 Adiciona uma marca (triângulo) que representa uma seta no início da reta.
 
-Por padrão, o tamanho do triângulo é 7 vezes a largura da linha.
+Caso o parâmetro *size* (opcional) não seja colocado,
+o tamanho do triângulo será 7 vezes a largura da linha.
 
 ### addArrowAtEnd(size)
 Adiciona uma marca (triângulo) que representa uma seta no fim da reta.
 
-Por padrão, o tamanho do triângulo é 7 vezes a largura da linha.
+Caso o parâmetro *size* (opcional) não seja colocado,
+o tamanho do triângulo será 7 vezes a largura da linha.
