@@ -9,7 +9,7 @@ scene[numeroDaCena].background = new Game.Background("imagemDoBackground.jpg");
 
 Por questão de segurança,
 vários métodos da classe Image foram desabilitados para esta classe.
-As classes desabilitadas são:
+Os métodos desabilitados são:
 
 - setPosition
 - setScale
